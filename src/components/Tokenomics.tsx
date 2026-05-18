@@ -185,6 +185,9 @@ export default function Tokenomics() {
                   <div className="text-3xl font-bold text-gray-900">1,000,000,000</div>
                   <div className="text-lg text-gray-600">$INFO</div>
                 </div>
+                <div>
+                  <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">CA: 2ACEWAyABfBB66w24XvbU3t9HNoRbMdszHQmEG8zEjfi</h3>
+                </div>
               </div>
             </div>
 
